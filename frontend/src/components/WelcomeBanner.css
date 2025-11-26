@@ -1,0 +1,25 @@
+@keyframes bubbleSlow {
+  0% {
+    transform: translateY(0) scale(1);
+  }
+  100% {
+    transform: translateY(-30px) scale(1.05);
+  }
+}
+
+@keyframes bubbleFast {
+  0% {
+    transform: translateY(0) scale(1);
+  }
+  100% {
+    transform: translateY(-50px) scale(1.1);
+  }
+}
+
+.animate-bubble-slow {
+  animation: bubbleSlow 6s ease-in-out infinite alternate;
+}
+
+.animate-bubble-fast {
+  animation: bubbleFast 3s ease-in-out infinite alternate;
+}
